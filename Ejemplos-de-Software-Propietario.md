@@ -54,3 +54,8 @@ Este es el principal y más implementado programa de ofimática existente en la 
 A pesar que, actualmente, existe una infinidad de antivirus con licencia libre, el programa antivirus Kaspersky forma parte de uno de los mejores y más conocidos programas de Software Propietario.
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo5/raw/main/imagen_2021-01-26_111603.png)
+
+**FUENTES**
+* https://ejemplos.net/ejemplos-de-software-propietario/
+* https://tecnomagazine.net/software-propietario/#Definicion_de_Software_propietario
+* http://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0187-358X2011000200003
