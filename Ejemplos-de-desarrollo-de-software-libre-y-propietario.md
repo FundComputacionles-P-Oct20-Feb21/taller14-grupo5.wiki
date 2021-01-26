@@ -22,3 +22,4 @@ Para que así sea, el software libre tiene que ir acompañado de su código fuen
 ## Fuentes Bibliograficas: 
 * https://www.ejemplos.co/25-ejemplos-de-software-libre/#ixzz6kfToDTF4
 * https://infoticstudio.com/https-infoticstudio-com-software-libre-privativo-diferencias/
+* https://infoticstudio.com/https-infoticstudio-com-software-libre-privativo-diferencias/
