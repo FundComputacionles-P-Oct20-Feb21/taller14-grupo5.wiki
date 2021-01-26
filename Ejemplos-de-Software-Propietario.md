@@ -8,6 +8,7 @@ Un software propietario se dependerá totalmente de la empresa desarrolladora, s
 * **Photoshop:**
 Este programa de edición de vídeos e imágenes, perteneciente a la marca Adobe, un programa de licencia privativa muy conocido en la actualidad.
 
+
 * **Mac:**
 Al igual que Windows, este es uno de los principales sistemas operativos que utilizan los ordenadores y es perteneciente a una empresa que le proporciona un software propietario al programa.
 
