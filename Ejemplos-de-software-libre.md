@@ -4,14 +4,16 @@
 
 Para que así sea, el software libre tiene que ir acompañado de su código fuente, permitiendo a los usuarios su total acceso y la absoluta libertad de distribuirlo, modificarlo, copiarlo y usarlo. Todo ello garantiza cuatro libertades que son de vital importancia para Richard Stallman por impulsar la cooperación y, en general, la solidaridad entre la sociedad. Éstas son:
 
-La libertad para ejecutar el programa sea cual sea el propósito.
-La libertad para estudiar el código fuente y el funcionamiento del programa y adaptarlo a tus necesidades.
-La libertad para ayudar a los demás a partir de la distribución de copias exactas del programa.
-La libertad para mejorar el programa y luego publicarlo para crear copias modificadas, sin estar obligado a notificarlo a nadie.
+* La libertad para ejecutar el programa sea cual sea el propósito.
+* La libertad para estudiar el código fuente y el funcionamiento del programa y adaptarlo a tus necesidades.
+* La libertad para ayudar a los demás a partir de la distribución de copias exactas del programa.
+* La libertad para mejorar el programa y luego publicarlo para crear copias modificadas, sin estar obligado a notificarlo a nadie.
 
 ## Ejemplo 
 * Mozilla Firefox. Es un navegador con numerosas funcionalidades y posibilidad de personalización, suele ser especialmente valorada su capacidad para proteger la vida privada del usuario.
-*7-Zip. Es un programa de compresión de archivos de alta eficiencia.
+
+* 7-Zip. Es un programa de compresión de archivos de alta eficiencia.
+
 * FreeBSD. Es un sistema operativo de acceso libre de tipo Unix, era muy popular antes de la llegada de Linux.
 
 ## Fuente: 
