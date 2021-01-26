@@ -17,8 +17,8 @@ Para que así sea, el software libre tiene que ir acompañado de su código fuen
 
 * FreeBSD. Es un sistema operativo de acceso libre de tipo Unix, era muy popular antes de la llegada de Linux.
 
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo5/raw/main/Captura%20de%20pantalla%202021-01-26%2010.35.17.png)
+
 ## Fuente: 
 * https://www.ejemplos.co/25-ejemplos-de-software-libre/#ixzz6kfToDTF4
 * https://infoticstudio.com/https-infoticstudio-com-software-libre-privativo-diferencias/
-
-![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo5/raw/main/Captura%20de%20pantalla%202021-01-26%2010.35.17.png)
