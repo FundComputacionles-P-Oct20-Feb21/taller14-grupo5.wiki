@@ -1,4 +1,4 @@
-# Ejemplos de desarrollo de software libre y propietario
+# Ejemplos de desarrollo de software libre
 ## Software libre
  El «software libre» es una cuestión de libertad, no de precio. Para comprender este concepto, debemos pensar en la acepción de libre como en «libertad de 
  expresión» y no como en «barra libre de cerveza».
