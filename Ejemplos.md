@@ -44,7 +44,6 @@ A pesar que, actualmente, existe una infinidad de antivirus con licencia libre, 
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo5/raw/main/imagen_2021-01-26_111603.png)
 
-**FUENTES**
 * https://ejemplos.net/ejemplos-de-software-propietario/
 * https://tecnomagazine.net/software-propietario/#Definicion_de_Software_propietario
 * http://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0187-358X2011000200003
@@ -54,4 +53,6 @@ A pesar que, actualmente, existe una infinidad de antivirus con licencia libre, 
 ## Fuentes Bibliograficas: 
 * https://www.ejemplos.co/25-ejemplos-de-software-libre/#ixzz6kfToDTF4
 * https://infoticstudio.com/https-infoticstudio-com-software-libre-privativo-diferencias/
-* https://infoticstudio.com/https-infoticstudio-com-software-libre-privativo-diferencias/
+* https://ejemplos.net/ejemplos-de-software-propietario/
+* https://tecnomagazine.net/software-propietario/#Definicion_de_Software_propietario
+* http://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0187-358X2011000200003
