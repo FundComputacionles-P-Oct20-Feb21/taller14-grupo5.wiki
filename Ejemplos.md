@@ -7,7 +7,7 @@
 
 * FreeBSD. Es un sistema operativo de acceso libre de tipo Unix, era muy popular antes de la llegada de Linux.
 <img src="https://www.silicon.es/wp-content/uploads/2014/01/freebsd_-1280x720.png" width="260" heigth="260">
--------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Ejemplos del sofwar Propietario
 * **Edge:**
 Este es otro buen ejemplo del software propietario, ya que este programa no puede ser modificado y posee licencia de pago para su adquisición.
